@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-i18n="opcionesTitulo">Opciones de Limpia Enlaces</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main class="contenedor">
+      <header class="cabecera">
+        <img src="iconos/icono-48.png" alt="" width="44" height="44" class="logo" />
+        <div>
+          <h1 data-i18n="opcionesTitulo">Opciones de Limpia Enlaces</h1>
+          <p class="subtitulo" data-i18n="opcionesSubtitulo">
+            Personaliza los parámetros que se quitan, protege dominios de confianza y respalda tu configuración.
+          </p>
+        </div>
+      </header>
+
+      <div id="aviso" class="aviso" role="status" aria-live="polite" hidden></div>
+
+      <section class="bloque">
+        <h2 data-i18n="opcionesSeccionGeneral">Comportamiento</h2>
+        <label class="opcion-check">
+          <input id="chk-auto" type="checkbox" />
+          <span data-i18n="opcionesLimpiezaAuto">
+            Limpiar parámetros automáticamente al navegar (DNR)
+          </span>
+        </label>
+        <label class="opcion-check">
+          <input id="chk-redirecciones" type="checkbox" />
+          <span data-i18n="opcionesDesenvolver">
+            Desenvolver redirecciones conocidas (Google, Facebook, Instagram, YouTube, LinkedIn)
+          </span>
+        </label>
+      </section>
+
+      <section class="bloque">
+        <h2 data-i18n="opcionesSeccionParametros">Parámetros propios</h2>
+        <p class="descripcion" data-i18n="opcionesParametrosDesc">
+          Añade otros nombres de parámetros que quieras eliminar además de la lista integrada.
+        </p>
+
+        <form id="form-parametro" class="formulario-linea" novalidate>
+          <input
+            id="input-parametro"
+            type="text"
+            autocomplete="off"
+            spellcheck="false"
+            data-i18n-placeholder="opcionesParametroPlaceholder"
+            placeholder="Ejemplo: ref_campana"
+          />
+          <button type="submit" class="btn-primario" data-i18n="opcionesBotonAnadir">Añadir</button>
+        </form>
+
+        <ul id="lista-parametros" class="lista-etiquetas"></ul>
+        <p id="vacio-parametros" class="estado-vacio" data-i18n="opcionesParametrosVacios">
+          Aún no has añadido parámetros propios.
+        </p>
+
+        <details class="desplegable">
+          <summary data-i18n="opcionesVerIntegrados">Ver parámetros integrados por defecto</summary>
+          <div id="contenedor-integrados" class="lista-integrados"></div>
+        </details>
+      </section>
+
+      <section class="bloque">
+        <h2 data-i18n="opcionesSeccionListaBlanca">Lista blanca de dominios</h2>
+        <p class="descripcion" data-i18n="opcionesListaBlancaDesc">
+          En estos dominios y sus subdominios no se modificará ningún enlace.
+        </p>
+
+        <form id="form-dominio" class="formulario-linea" novalidate>
+          <input
+            id="input-dominio"
+            type="text"
+            autocomplete="off"
+            spellcheck="false"
+            data-i18n-placeholder="opcionesDominioPlaceholder"
+            placeholder="Ejemplo: tienda-ejemplo.com"
+          />
+          <button type="submit" class="btn-primario" data-i18n="opcionesBotonAnadir">Añadir</button>
+        </form>
+
+        <ul id="lista-dominios" class="lista-etiquetas"></ul>
+        <p id="vacio-dominios" class="estado-vacio" data-i18n="opcionesListaBlancaVacia">
+          No hay dominios en la lista blanca.
+        </p>
+      </section>
+
+      <section class="bloque">
+        <h2 data-i18n="opcionesSeccionRespaldo">Respaldo y restablecimiento</h2>
+        <p class="descripcion" data-i18n="opcionesRespaldoDesc">
+          Exporta tu configuración en JSON o importa un archivo validado.
+        </p>
+
+        <div class="grupo-botones">
+          <button id="btn-exportar" type="button" class="btn-secundario" data-i18n="opcionesBotonExportar">
+            Exportar JSON
+          </button>
+
+          <button id="btn-importar" type="button" class="btn-secundario" data-i18n="opcionesBotonImportar">
+            Importar JSON
+          </button>
+          <input id="input-importar" type="file" accept="application/json,.json" hidden />
+
+          <button id="btn-restaurar" type="button" class="btn-peligro" data-i18n="opcionesBotonRestaurar">
+            Restaurar valores por defecto
+          </button>
+        </div>
+
+        <div id="confirmacion-restaurar" class="confirmacion" hidden>
+          <button id="btn-confirmar-restaurar" type="button" class="btn-peligro-solido" data-i18n="opcionesConfirmarRestaurar">
+            Confirmar restauración
+          </button>
+          <button id="btn-cancelar-restaurar" type="button" class="btn-secundario" data-i18n="opcionesCancelar">
+            Cancelar
+          </button>
+        </div>
+      </section>
+
+      <footer class="pie">
+        <p data-i18n="opcionesPrivacidadPie">
+          Limpia Enlaces funciona 100 % en local. No envía datos a ningún servidor ni guarda tu historial.
+        </p>
+      </footer>
+    </main>
+
+    <script type="module" src="options.js"></script>
+  </body>
+</html>

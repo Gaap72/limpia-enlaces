@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Limpia Enlaces">
+  <defs>
+    <linearGradient id="fondo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f766e" />
+      <stop offset="100%" stop-color="#14b8a6" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#fondo)" />
+  <g transform="translate(64 66) rotate(-45)" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round">
+    <rect x="-38" y="-14" width="38" height="28" rx="14" />
+    <rect x="0" y="-14" width="38" height="28" rx="14" />
+    <line x1="-11" y1="0" x2="11" y2="0" stroke="#ffffff" stroke-width="10" />
+  </g>
+  <path d="M97 19 L100.5 28.5 L110 32 L100.5 35.5 L97 45 L93.5 35.5 L84 32 L93.5 28.5 Z" fill="#fef08a" />
+</svg>

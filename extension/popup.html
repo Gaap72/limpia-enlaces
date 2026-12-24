@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-i18n="extNombre">Limpia Enlaces</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <header class="encabezado">
+        <div class="marca">
+          <img src="iconos/icono-32.png" alt="" width="28" height="28" class="logo" />
+          <div>
+            <h1 class="titulo" data-i18n="extNombre">Limpia Enlaces</h1>
+            <p class="subtitulo" data-i18n="popupSubtitulo">Protección contra rastreo en URLs</p>
+          </div>
+        </div>
+        <span id="insignia-estado" class="insignia activa" data-i18n="estadoActiva">Activa</span>
+      </header>
+
+      <section class="tarjeta fila-interruptor">
+        <div class="texto-interruptor">
+          <label for="interruptor-auto" class="etiqueta-fuerte" data-i18n="popupLimpiezaAutoTitulo">
+            Limpieza automática
+          </label>
+          <p class="ayuda" data-i18n="popupLimpiezaAutoDesc">
+            Elimina rastreadores al navegar con reglas nativas DNR
+          </p>
+        </div>
+        <label class="switch">
+          <input id="interruptor-auto" type="checkbox" checked />
+          <span class="deslizador" aria-hidden="true"></span>
+        </label>
+      </section>
+
+      <section
+        class="tarjeta contador-tarjeta"
+        aria-label="Estadística local"
+        data-i18n-aria-label="popupContadorAria"
+      >
+        <div class="contador-cabecera">
+          <span class="etiqueta-suave" data-i18n="popupContadorEtiqueta">Enlaces limpiados</span>
+          <strong id="valor-contador" class="contador-numero">0</strong>
+        </div>
+        <p class="ayuda" data-i18n="popupContadorNota">
+          Solo se guarda el número en este equipo; nunca tus enlaces ni tu historial.
+        </p>
+      </section>
+
+      <section class="acciones">
+        <button id="btn-limpiar-pestana" type="button" class="btn-primario" data-i18n="popupBotonLimpiarPestana">
+          Limpiar el enlace de esta pestaña y copiarlo
+        </button>
+
+        <p id="mensaje-estado" class="mensaje-estado" role="status" aria-live="polite" hidden></p>
+
+        <button id="btn-opciones" type="button" class="btn-secundario" data-i18n="popupBotonOpciones">
+          Opciones y lista blanca
+        </button>
+      </section>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

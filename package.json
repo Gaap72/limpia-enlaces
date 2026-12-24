@@ -1,0 +1,18 @@
+{
+  "name": "limpia-enlaces",
+  "version": "1.0.0",
+  "description": "Extensión de navegador Manifest V3 que elimina parámetros de rastreo de los enlaces.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Genaro Aurelio Antonio Pacheco",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "generar-iconos": "node scripts/generar-iconos.mjs",
+    "copiar-limpiador": "node scripts/copiar-limpiador.mjs",
+    "test": "node --test pruebas/*.test.mjs",
+    "empaquetar": "node scripts/empaquetar.mjs"
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "extNombre": {
+    "message": "Limpia Enlaces",
+    "description": "Extension name"
+  },
+  "extDescripcion": {
+    "message": "Removes tracking parameters (utm_*, fbclid, gclid, etc.) when browsing and copying links. Private and telemetry-free.",
+    "description": "Short description for the web store and extensions manager"
+  },
+  "menuCopiarEnlace": {
+    "message": "Copy clean link",
+    "description": "Context menu item shown on links"
+  },
+  "popupSubtitulo": {
+    "message": "URL tracking protection",
+    "description": "Popup subtitle"
+  },
+  "estadoActiva": {
+    "message": "Active",
+    "description": "Badge label when automatic cleaning is enabled"
+  },
+  "estadoPausada": {
+    "message": "Paused",
+    "description": "Badge label when automatic cleaning is disabled"
+  },
+  "popupLimpiezaAutoTitulo": {
+    "message": "Automatic cleaning",
+    "description": "Label for the automatic cleaning switch"
+  },
+  "popupLimpiezaAutoDesc": {
+    "message": "Strips trackers while browsing with native DNR rules",
+    "description": "Short description for the DNR switch"
+  },
+  "popupContadorEtiqueta": {
+    "message": "Links cleaned",
+    "description": "Local counter label"
+  },
+  "popupContadorAria": {
+    "message": "Local statistics",
+    "description": "Accessible label for the counter card"
+  },
+  "popupContadorNota": {
+    "message": "Only this number is stored locally; never your links or browsing history.",
+    "description": "Privacy note next to the counter"
+  },
+  "popupBotonLimpiarPestana": {
+    "message": "Clean this tab's link and copy it",
+    "description": "Primary button to clean and copy the active tab URL"
+  },
+  "popupBotonOpciones": {
+    "message": "Options & allowlist",
+    "description": "Button to open the options page"
+  },
+  "popupMensajeCopiadoLimpio": {
+    "message": "Link copied ($1 parameters removed).",
+    "description": "Feedback when the link was copied after removing parameters"
+  },
+  "popupMensajeCopiadoUnParam": {
+    "message": "Link copied (1 parameter removed).",
+    "description": "Singular feedback when one parameter was removed"
+  },
+  "popupMensajeCopiadoRedireccion": {
+    "message": "Redirect unwrapped and clean link copied.",
+    "description": "Feedback when a redirect was unwrapped without extra parameters"
+  },
+  "popupMensajeYaLimpio": {
+    "message": "This link was already clean. Copied to clipboard.",
+    "description": "Feedback when no trackers were present"
+  },
+  "popupMensajeListaBlanca": {
+    "message": "Domain in allowlist: link copied without changes.",
+    "description": "Feedback when the active tab domain is in the allowlist"
+  },
+  "popupMensajeNoHttp": {
+    "message": "This tab is not http/https and is left untouched.",
+    "description": "Feedback for internal browser pages"
+  },
+  "popupMensajeError": {
+    "message": "Could not read or copy this tab's link.",
+    "description": "Generic popup error message"
+  },
+  "popupMensajeErrorReglas": {
+    "message": "Could not update automatic rules.",
+    "description": "Error when toggling automatic cleaning fails"
+  },
+  "opcionesTitulo": {
+    "message": "Limpia Enlaces Options",
+    "description": "Options page title"
+  },
+  "opcionesSubtitulo": {
+    "message": "Customize removed parameters, allowlist trusted domains, and back up your settings.",
+    "description": "Options page subtitle"
+  },
+  "opcionesSeccionGeneral": {
+    "message": "Behavior",
+    "description": "General behavior section title"
+  },
+  "opcionesLimpiezaAuto": {
+    "message": "Automatically clean parameters while browsing (DNR)",
+    "description": "Setting to enable or pause DNR"
+  },
+  "opcionesDesenvolver": {
+    "message": "Unwrap known redirects (Google, Facebook, Instagram, YouTube, LinkedIn)",
+    "description": "Setting to unwrap redirects when copying links"
+  },
+  "opcionesSeccionParametros": {
+    "message": "Custom parameters",
+    "description": "Custom parameters section title"
+  },
+  "opcionesParametrosDesc": {
+    "message": "Add extra parameter names to strip in addition to the built-in list.",
+    "description": "Custom parameters description"
+  },
+  "opcionesParametroPlaceholder": {
+    "message": "Example: ref_campaign",
+    "description": "Parameter input placeholder"
+  },
+  "opcionesBotonAnadir": {
+    "message": "Add",
+    "description": "Add item button"
+  },
+  "opcionesParametrosVacios": {
+    "message": "You have not added any custom parameters yet.",
+    "description": "Empty state for custom parameters"
+  },
+  "opcionesVerIntegrados": {
+    "message": "View built-in default parameters",
+    "description": "Collapsible default parameters list"
+  },
+  "opcionesSeccionListaBlanca": {
+    "message": "Domain allowlist",
+    "description": "Domain allowlist section title"
+  },
+  "opcionesListaBlancaDesc": {
+    "message": "Links on these domains and their subdomains will never be modified.",
+    "description": "Domain allowlist description"
+  },
+  "opcionesDominioPlaceholder": {
+    "message": "Example: example-shop.com",
+    "description": "Domain input placeholder"
+  },
+  "opcionesListaBlancaVacia": {
+    "message": "No domains in the allowlist.",
+    "description": "Empty state for the allowlist"
+  },
+  "opcionesSeccionRespaldo": {
+    "message": "Backup & reset",
+    "description": "Export/import/reset section title"
+  },
+  "opcionesRespaldoDesc": {
+    "message": "Export your settings as JSON or import a validated file.",
+    "description": "Backup section description"
+  },
+  "opcionesBotonExportar": {
+    "message": "Export JSON",
+    "description": "Export settings button"
+  },
+  "opcionesBotonImportar": {
+    "message": "Import JSON",
+    "description": "Import settings button"
+  },
+  "opcionesBotonRestaurar": {
+    "message": "Restore defaults",
+    "description": "Restore defaults button"
+  },
+  "opcionesConfirmarRestaurar": {
+    "message": "Confirm reset",
+    "description": "Confirm reset button"
+  },
+  "opcionesCancelar": {
+    "message": "Cancel",
+    "description": "Cancel button"
+  },
+  "opcionesEliminarElemento": {
+    "message": "Remove",
+    "description": "Label for item removal button"
+  },
+  "opcionesGuardado": {
+    "message": "Settings saved and rules updated.",
+    "description": "Toast after saving settings"
+  },
+  "opcionesParametroInvalido": {
+    "message": "Enter a valid parameter name (letters, numbers, _, -, . or ~).",
+    "description": "Error for invalid parameter name"
+  },
+  "opcionesParametroDuplicado": {
+    "message": "That parameter is already in your list.",
+    "description": "Error for duplicate parameter"
+  },
+  "opcionesDominioInvalido": {
+    "message": "Enter a valid domain (for example, example.com).",
+    "description": "Error for invalid domain"
+  },
+  "opcionesDominioDuplicado": {
+    "message": "That domain is already in the allowlist.",
+    "description": "Error for duplicate domain"
+  },
+  "opcionesExportado": {
+    "message": "JSON file downloaded.",
+    "description": "Confirmation after exporting"
+  },
+  "opcionesImportado": {
+    "message": "Settings imported successfully.",
+    "description": "Confirmation after importing"
+  },
+  "opcionesRestaurado": {
+    "message": "Default settings restored.",
+    "description": "Confirmation after resetting"
+  },
+  "opcionesErrorGuardar": {
+    "message": "Could not save settings.",
+    "description": "Error when local storage save fails"
+  },
+  "opcionesErrorReglas": {
+    "message": "Settings saved, but automatic rules could not be updated.",
+    "description": "Error when settings save succeeds but DNR rule update fails"
+  },
+  "opcionesErrorLeerArchivo": {
+    "message": "Could not read the selected file.",
+    "description": "Error when reading an imported JSON file fails"
+  },
+  "errorJsonVacio": {
+    "message": "The JSON file is empty.",
+    "description": "Validation error for empty JSON file"
+  },
+  "errorJsonInvalido": {
+    "message": "The text is not valid JSON.",
+    "description": "Validation error for malformed JSON"
+  },
+  "errorConfigNoObjeto": {
+    "message": "Settings must be a JSON object.",
+    "description": "Validation error when JSON root is not an object"
+  },
+  "errorVersionNoSoportada": {
+    "message": "Unsupported settings version (expected $1).",
+    "description": "Validation error for unsupported config version"
+  },
+  "errorCampoLimpiezaInvalido": {
+    "message": "The \"limpiezaAutomatica\" field must be a boolean.",
+    "description": "Validation error for limpiezaAutomatica"
+  },
+  "errorCampoRedireccionesInvalido": {
+    "message": "The \"desenvolverRedirecciones\" field must be a boolean.",
+    "description": "Validation error for desenvolverRedirecciones"
+  },
+  "errorCampoParametrosNoLista": {
+    "message": "The \"parametrosPropios\" field must be a list.",
+    "description": "Validation error when parametrosPropios is not an array"
+  },
+  "errorDemasiadosParametros": {
+    "message": "Too many custom parameters (maximum allowed: $1).",
+    "description": "Error when exceeding the custom parameters limit"
+  },
+  "errorParametroInvalidoImportar": {
+    "message": "Invalid parameter: \"$1\".",
+    "description": "Validation error for an invalid imported parameter"
+  },
+  "errorCampoListaBlancaNoLista": {
+    "message": "The \"listaBlanca\" field must be a list.",
+    "description": "Validation error when listaBlanca is not an array"
+  },
+  "errorDemasiadosDominios": {
+    "message": "Too many domains in the allowlist (maximum allowed: $1).",
+    "description": "Error when exceeding the allowlist domain limit"
+  },
+  "errorDominioInvalidoImportar": {
+    "message": "Invalid domain in allowlist: \"$1\".",
+    "description": "Validation error for an invalid imported domain"
+  },
+  "opcionesPrivacidadPie": {
+    "message": "Limpia Enlaces runs 100% locally. It never sends data to any server or stores your history.",
+    "description": "Privacy note in the options footer"
+  }
+}

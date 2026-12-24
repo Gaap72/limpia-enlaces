@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Limpia Enlaces — Extensión Manifest V3 sin rastreo</title>
+    <meta
+      name="description"
+      content="Prueba interactiva de Limpia Enlaces: extensión de Chrome y Edge (Manifest V3) que elimina parámetros de rastreo como utm_*, fbclid y gclid."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%230f766e'/%3E%3Cstop offset='100%25' stop-color='%2314b8a6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='4' y='4' width='120' height='120' rx='28' fill='url(%23g)'/%3E%3Cg transform='translate(64 66) rotate(-45)' fill='none' stroke='%23fff' stroke-width='11' stroke-linecap='round'%3E%3Crect x='-38' y='-14' width='38' height='28' rx='14'/%3E%3Crect x='0' y='-14' width='38' height='28' rx='14'/%3E%3Cline x1='-11' y1='0' x2='11' y2='0' stroke-width='10'/%3E%3C/g%3E%3Cpath d='M97 19 L100.5 28.5 L110 32 L100.5 35.5 L97 45 L93.5 35.5 L84 32 L93.5 28.5 Z' fill='%23fef08a'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body>
+    <a class="enlace-salto" href="#contenido" data-t="salto">Ir al contenido principal</a>
+
+    <header class="barra-superior">
+      <div class="barra-interior">
+        <a class="marca" href="./">
+          <svg width="28" height="28" viewBox="0 0 128 128" aria-hidden="true">
+            <defs>
+              <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#0f766e" />
+                <stop offset="100%" stop-color="#14b8a6" />
+              </linearGradient>
+            </defs>
+            <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#logo-grad)" />
+            <g transform="translate(64 66) rotate(-45)" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round">
+              <rect x="-38" y="-14" width="38" height="28" rx="14" />
+              <rect x="0" y="-14" width="38" height="28" rx="14" />
+              <line x1="-11" y1="0" x2="11" y2="0" stroke-width="10" />
+            </g>
+            <path d="M97 19 L100.5 28.5 L110 32 L100.5 35.5 L97 45 L93.5 35.5 L84 32 L93.5 28.5 Z" fill="#fef08a" />
+          </svg>
+          <span>Limpia Enlaces</span>
+        </a>
+
+        <nav class="nav-enlaces" aria-label="Principal">
+          <a href="#demo" data-t="navDemo">Limpiador</a>
+          <a href="#como-funciona" data-t="navComo">Cómo funciona</a>
+          <a href="#instalar" data-t="navInstalar">Instalar</a>
+          <a href="privacidad.html" data-t="navPrivacidad">Privacidad</a>
+        </nav>
+
+        <div class="controles-barra">
+          <button id="btn-tema" type="button" class="btn-control" aria-label="Cambiar tema">
+            Oscuro
+          </button>
+          <button id="btn-idioma" type="button" class="btn-control" aria-label="Switch language">
+            EN
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="contenido" class="contenedor">
+      <section class="hero">
+        <span class="etiqueta-hero" data-t="heroEtiqueta">Chrome y Edge · Manifest V3 · Sin dependencias</span>
+        <h1 data-t="heroTitulo">Comparte enlaces limpios sin parámetros de rastreo</h1>
+        <p class="lead" data-t="heroLead">
+          Limpia Enlaces quita automáticamente parámetros como utm_source, fbclid, gclid o si de YouTube y Spotify, desenvuelve redirecciones conocidas y funciona 100 % en tu navegador sin enviar datos a ningún servidor.
+        </p>
+        <div class="hero-acciones">
+          <a href="#demo" class="btn btn-primario" data-t="heroBtnProbar">Probar el limpiador</a>
+          <a href="#instalar" class="btn btn-secundario" data-t="heroBtnInstalar">Instalar en modo desarrollador</a>
+          <a
+            href="https://github.com/Gaap72/limpia-enlaces"
+            class="btn btn-secundario"
+            rel="noopener noreferrer"
+            data-t="heroBtnRepo"
+          >
+            Ver código en GitHub
+          </a>
+        </div>
+      </section>
+
+      <section id="demo" class="seccion">
+        <h2 data-t="demoTitulo">Limpiador interactivo</h2>
+        <p class="subtexto" data-t="demoSubtexto">
+          Esta prueba usa exactamente el mismo módulo <code>limpiador.js</code> que ejecuta la extensión. Pega cualquier enlace para ver al instante qué se quita y qué se conserva.
+        </p>
+
+        <div class="panel-demo">
+          <div>
+            <label for="url-entrada" class="etiqueta-campo" data-t="demoEntradaLabel">
+              Enlace original
+            </label>
+            <textarea
+              id="url-entrada"
+              class="entrada-url"
+              spellcheck="false"
+              placeholder="https://ejemplo.com/articulo?utm_source=boletin&amp;id=42"
+            ></textarea>
+          </div>
+
+          <div class="ejemplos-fila">
+            <span class="ejemplos-label" data-t="demoEjemplosLabel">Ejemplos rápidos:</span>
+            <button type="button" class="btn-ejemplo" data-ejemplo="utm" data-t="ejUtm">Artículo con UTM</button>
+            <button type="button" class="btn-ejemplo" data-ejemplo="google" data-t="ejGoogle">Redirección Google</button>
+            <button type="button" class="btn-ejemplo" data-ejemplo="facebook" data-t="ejFacebook">Redirección Facebook</button>
+            <button type="button" class="btn-ejemplo" data-ejemplo="youtube" data-t="ejYoutube">YouTube (si + t)</button>
+            <button type="button" class="btn-ejemplo" data-ejemplo="spotify" data-t="ejSpotify">Spotify (si)</button>
+          </div>
+
+          <div class="opciones-demo">
+            <div>
+              <label for="demo-extra" class="etiqueta-campo" data-t="demoExtraLabel">
+                Parámetros propios (separados por coma)
+              </label>
+              <input id="demo-extra" type="text" placeholder="ref, campana" spellcheck="false" />
+            </div>
+            <div>
+              <label for="demo-blanca" class="etiqueta-campo" data-t="demoBlancaLabel">
+                Lista blanca de dominios (separados por coma)
+              </label>
+              <input id="demo-blanca" type="text" placeholder="ejemplo.com" spellcheck="false" />
+            </div>
+            <label class="check-demo">
+              <input id="demo-redirecciones" type="checkbox" checked />
+              <span data-t="demoRedirLabel">Desenvolver redirecciones</span>
+            </label>
+          </div>
+
+          <div class="caja-analisis">
+            <p class="titulo-caja" data-t="demoAnalisisTitulo">Análisis resaltado</p>
+            <div id="avisos-analisis" class="avisos-analisis"></div>
+            <div id="vista-resaltada" class="vista-resaltada" aria-live="polite"></div>
+          </div>
+
+          <div>
+            <p class="etiqueta-campo" data-t="demoResultadoLabel">Enlace limpio</p>
+            <div class="salida-fila">
+              <p id="url-salida" class="salida-url"></p>
+              <button id="btn-copiar" type="button" class="btn btn-primario" data-t="demoBtnCopiar">
+                Copiar enlace limpio
+              </button>
+            </div>
+          </div>
+
+          <div class="metricas-fila" aria-live="polite">
+            <span class="metrica">
+              <span data-t="metricaQuitados">Parámetros quitados:</span>
+              <strong id="m-quitados">0</strong>
+            </span>
+            <span class="metrica">
+              <span data-t="metricaAhorrados">Caracteres ahorrados:</span>
+              <strong id="m-ahorrados">0</strong>
+            </span>
+            <span id="aviso-copia" class="metrica" hidden></span>
+          </div>
+        </div>
+      </section>
+
+      <section id="como-funciona" class="seccion">
+        <h2 data-t="comoTitulo">¿Por qué importa limpiar los parámetros de rastreo?</h2>
+        <p class="subtexto" data-t="comoSubtexto">
+          Cuando copias un enlace desde redes sociales, boletines o anuncios, suele incluir etiquetas de campaña (como <code>utm_source</code>) e identificadores únicos (como <code>fbclid</code> o <code>si</code>) que rastrean el origen del tráfico o vinculan quién compartió el enlace con quién lo abre. Limpiarlos protege tu privacidad y deja direcciones más cortas y legibles.
+        </p>
+
+        <div class="grid-tarjetas">
+          <article class="tarjeta">
+            <h3 data-t="cardDnrTitulo">Limpieza automática con DNR</h3>
+            <p data-t="cardDnrTexto">
+              Usa Declarative Net Request de Manifest V3 (transform.queryTransform.removeParams). El navegador limpia las URLs de forma nativa sin ejecutar JavaScript en cada página ni exponer tu historial.
+            </p>
+          </article>
+          <article class="tarjeta">
+            <h3 data-t="cardMenuTitulo">Menú contextual y pestaña activa</h3>
+            <p data-t="cardMenuTexto">
+              Haz clic derecho sobre cualquier enlace para copiarlo limpio al portapapeles, o limpia la pestaña actual desde el popup con un clic.
+            </p>
+          </article>
+          <article class="tarjeta">
+            <h3 data-t="cardPrivTitulo">Permisos mínimos y cero telemetría</h3>
+            <p data-t="cardPrivTexto">
+              Sin código remoto, sin analítica y sin historial. Solo guarda tu configuración y un contador numérico local en tu equipo.
+            </p>
+          </article>
+        </div>
+
+        <div id="catalogo-contenedor" class="catalogo-grid"></div>
+      </section>
+
+      <section id="instalar" class="seccion">
+        <h2 data-t="instalarTitulo">Instalar en modo desarrollador (Chrome y Edge)</h2>
+        <p class="subtexto" data-t="instalarSubtexto">
+          Puedes probar la extensión directamente desde el código fuente sin pasos de compilación:
+        </p>
+
+        <div class="tarjeta">
+          <ol class="pasos-lista">
+            <li data-t="paso1">Descarga o clona el repositorio <code>limpia-enlaces</code>.</li>
+            <li data-t="paso2">Abre <code>chrome://extensions</code> en Chrome o <code>edge://extensions</code> en Microsoft Edge.</li>
+            <li data-t="paso3">Activa el interruptor <strong>Modo de desarrollador</strong>.</li>
+            <li data-t="paso4">Pulsa <strong>Cargar descomprimida</strong> y selecciona la carpeta <code>extension/</code>.</li>
+            <li data-t="paso5">Fija el icono en la barra de herramientas para ver el estado y limpiar la pestaña activa.</li>
+          </ol>
+        </div>
+      </section>
+
+      <footer class="pie">
+        <span>Limpia Enlaces · Licencia MIT · Genaro Aurelio Antonio Pacheco (Gaap72)</span>
+        <div class="pie-enlaces">
+          <a href="privacidad.html" data-t="navPrivacidad">Privacidad</a>
+          <a href="https://github.com/Gaap72/limpia-enlaces" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </footer>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

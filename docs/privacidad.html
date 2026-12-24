@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Política de privacidad / Privacy Policy — Limpia Enlaces</title>
+    <meta
+      name="description"
+      content="Política de privacidad de la extensión Limpia Enlaces (español e inglés). Sin telemetría, sin servidores, sin historial."
+    />
+    <link rel="stylesheet" href="estilos.css" />
+    <script src="tema.js"></script>
+  </head>
+  <body>
+    <header class="barra-superior">
+      <div class="barra-interior">
+        <a class="marca" href="index.html">
+          <span>Limpia Enlaces</span>
+        </a>
+        <nav class="nav-enlaces" aria-label="Idioma">
+          <a href="#es">Español</a>
+          <a href="#en">English</a>
+          <a href="index.html">← Demo</a>
+        </nav>
+        <div class="controles-barra">
+          <button
+            id="btn-tema-privacidad"
+            type="button"
+            class="btn-control"
+            aria-label="Cambiar tema / Switch theme"
+          >
+            Oscuro / Dark
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="contenedor">
+      <section id="es" class="seccion" style="margin-top: 8px">
+        <span class="etiqueta-hero">Política de privacidad</span>
+        <h1>Política de privacidad de Limpia Enlaces</h1>
+        <p class="subtexto">Última actualización: 24 de diciembre de 2026</p>
+
+        <div class="tarjeta" style="margin-bottom: 16px">
+          <h3>Resumen</h3>
+          <p>
+            <strong>Limpia Enlaces no recopila, guarda ni transmite ningún dato personal ni historial de navegación.</strong>
+            Todo el procesamiento ocurre de forma local dentro de tu navegador. La extensión no realiza conexiones de red a servidores externos, no utiliza analítica ni telemetría y no incluye código remoto.
+          </p>
+        </div>
+
+        <div class="tarjeta" style="margin-bottom: 16px">
+          <h3>Qué se guarda únicamente en tu dispositivo</h3>
+          <ul class="pasos-lista" style="margin-top: 8px">
+            <li>
+              <strong>Preferencias de configuración (<code>chrome.storage.local</code>):</strong>
+              estado del interruptor de limpieza automática, opción de desenvolver redirecciones, tu lista de parámetros propios y tu lista blanca de dominios. Todo permanece solo en este dispositivo y no se sincroniza con cuentas externas.
+            </li>
+            <li>
+              <strong>Contador numérico (<code>chrome.storage.local</code>):</strong>
+              únicamente un número entero con la cantidad de enlaces limpiados manualmente. Nunca se guarda ninguna URL, dominio visitado ni fecha de navegación.
+            </li>
+          </ul>
+        </div>
+
+        <div class="tarjeta">
+          <h3>Justificación de permisos</h3>
+          <table class="tabla-permisos">
+            <thead>
+              <tr>
+                <th>Permiso</th>
+                <th>Para qué se utiliza</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>declarativeNetRequest</code></td>
+                <td>Registra reglas nativas <code>queryTransform.removeParams</code> para que el navegador elimine rastreadores sin que el JavaScript de la extensión lea las URLs que visitas.</td>
+              </tr>
+              <tr>
+                <td><code>host_permissions</code> (<code>http://*/*</code>, <code>https://*/*</code>)</td>
+                <td>Requerido por Manifest V3 para que las reglas declarativas de transformación puedan actuar en navegaciones web HTTP/HTTPS. Aunque concede acceso amplio a sitios web (lo que muestra el aviso estándar del navegador al instalar), la extensión nunca inyecta scripts ni lee el contenido de las páginas.</td>
+              </tr>
+              <tr>
+                <td><code>contextMenus</code></td>
+                <td>Añade la opción «Copiar enlace limpio» al menú contextual sobre enlaces.</td>
+              </tr>
+              <tr>
+                <td><code>activeTab</code></td>
+                <td>Lee la URL de la pestaña actual solo cuando pulsas explícitamente el botón del popup para limpiarla y copiarla.</td>
+              </tr>
+              <tr>
+                <td><code>clipboardWrite</code> y <code>offscreen</code></td>
+                <td>Permite copiar el enlace limpio al portapapeles desde el menú contextual siguiendo el patrón oficial de Manifest V3.</td>
+              </tr>
+              <tr>
+                <td><code>storage</code></td>
+                <td>Guarda tus preferencias y el contador numérico local.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="en" class="seccion" lang="en">
+        <span class="etiqueta-hero">Privacy Policy</span>
+        <h2>Limpia Enlaces Privacy Policy</h2>
+        <p class="subtexto">Last updated: December 24, 2026</p>
+
+        <div class="tarjeta" style="margin-bottom: 16px">
+          <h3>Summary</h3>
+          <p>
+            <strong>Limpia Enlaces does not collect, store, sell, or transmit any personal data or browsing history.</strong>
+            All URL cleaning happens locally inside your browser. The extension makes zero network requests to external servers, uses no analytics or telemetry, and loads no remote code.
+          </p>
+        </div>
+
+        <div class="tarjeta" style="margin-bottom: 16px">
+          <h3>What is stored locally on your device</h3>
+          <ul class="pasos-lista" style="margin-top: 8px">
+            <li>
+              <strong>User settings (<code>chrome.storage.local</code>):</strong>
+              automatic cleaning toggle, redirect unwrapping preference, your custom tracking parameter names, and your domain allowlist. Everything stays strictly on this device and is never synced to external accounts.
+            </li>
+            <li>
+              <strong>Numeric counter (<code>chrome.storage.local</code>):</strong>
+              a single integer counting manually cleaned links. No URLs, visited domains, or browsing history are ever stored.
+            </li>
+          </ul>
+        </div>
+
+        <div class="tarjeta">
+          <h3>Permissions explained</h3>
+          <table class="tabla-permisos">
+            <thead>
+              <tr>
+                <th>Permission</th>
+                <th>Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>declarativeNetRequest</code></td>
+                <td>Registers native <code>queryTransform.removeParams</code> rules so the browser strips tracking parameters without the extension's JavaScript reading your browsing URLs.</td>
+              </tr>
+              <tr>
+                <td><code>host_permissions</code> (<code>http://*/*</code>, <code>https://*/*</code>)</td>
+                <td>Required by Manifest V3 so declarative redirect/transform rules can modify HTTP/HTTPS navigation URLs. While this grants broad access to websites (triggering the browser's standard install warning), the extension never injects content scripts or reads page content.</td>
+              </tr>
+              <tr>
+                <td><code>contextMenus</code></td>
+                <td>Adds the "Copy clean link" item to the link right-click menu.</td>
+              </tr>
+              <tr>
+                <td><code>activeTab</code></td>
+                <td>Reads the active tab's URL only when you explicitly click the popup button to clean and copy it.</td>
+              </tr>
+              <tr>
+                <td><code>clipboardWrite</code> &amp; <code>offscreen</code></td>
+                <td>Writes the cleaned link to the clipboard from the context menu using the official Manifest V3 offscreen document pattern.</td>
+              </tr>
+              <tr>
+                <td><code>storage</code></td>
+                <td>Stores your preferences and the local numeric counter.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <footer class="pie">
+        <span>Limpia Enlaces · Genaro Aurelio Antonio Pacheco (Gaap72)</span>
+        <div class="pie-enlaces">
+          <a href="index.html">Demo</a>
+          <a href="https://github.com/Gaap72/limpia-enlaces" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>

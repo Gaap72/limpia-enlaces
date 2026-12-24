@@ -1,0 +1,274 @@
+{
+  "extNombre": {
+    "message": "Limpia Enlaces",
+    "description": "Nombre de la extensión"
+  },
+  "extDescripcion": {
+    "message": "Quita parámetros de rastreo (utm_*, fbclid, gclid, etc.) al navegar y al copiar enlaces. Privado y sin telemetría.",
+    "description": "Descripción corta para la tienda y el gestor de extensiones"
+  },
+  "menuCopiarEnlace": {
+    "message": "Copiar enlace limpio",
+    "description": "Opción del menú contextual sobre enlaces"
+  },
+  "popupSubtitulo": {
+    "message": "Protección contra rastreo en URLs",
+    "description": "Subtítulo del popup"
+  },
+  "estadoActiva": {
+    "message": "Activa",
+    "description": "Etiqueta cuando la limpieza automática está activada"
+  },
+  "estadoPausada": {
+    "message": "Pausada",
+    "description": "Etiqueta cuando la limpieza automática está desactivada"
+  },
+  "popupLimpiezaAutoTitulo": {
+    "message": "Limpieza automática",
+    "description": "Etiqueta del interruptor de limpieza automática"
+  },
+  "popupLimpiezaAutoDesc": {
+    "message": "Elimina rastreadores al navegar con reglas nativas DNR",
+    "description": "Descripción corta del interruptor DNR"
+  },
+  "popupContadorEtiqueta": {
+    "message": "Enlaces limpiados",
+    "description": "Título del contador local"
+  },
+  "popupContadorAria": {
+    "message": "Estadística local",
+    "description": "Etiqueta accesible de la tarjeta de contador"
+  },
+  "popupContadorNota": {
+    "message": "Solo se guarda el número en este equipo; nunca tus enlaces ni tu historial.",
+    "description": "Nota de privacidad junto al contador"
+  },
+  "popupBotonLimpiarPestana": {
+    "message": "Limpiar el enlace de esta pestaña y copiarlo",
+    "description": "Botón principal para limpiar y copiar la URL activa"
+  },
+  "popupBotonOpciones": {
+    "message": "Opciones y lista blanca",
+    "description": "Enlace para abrir la página de opciones"
+  },
+  "popupMensajeCopiadoLimpio": {
+    "message": "Enlace copiado ($1 parámetros quitados).",
+    "description": "Aviso cuando se copió el enlace tras quitar parámetros"
+  },
+  "popupMensajeCopiadoUnParam": {
+    "message": "Enlace copiado (1 parámetro quitado).",
+    "description": "Aviso singular cuando se quitó un parámetro"
+  },
+  "popupMensajeCopiadoRedireccion": {
+    "message": "Redirección desenvuelta y enlace limpio copiado.",
+    "description": "Aviso cuando se desenvolvió una redirección sin parámetros adicionales"
+  },
+  "popupMensajeYaLimpio": {
+    "message": "Este enlace ya estaba limpio. Copiado al portapapeles.",
+    "description": "Aviso cuando no había rastreadores"
+  },
+  "popupMensajeListaBlanca": {
+    "message": "Dominio en lista blanca: enlace copiado sin modificar.",
+    "description": "Aviso cuando el dominio de la pestaña está en la lista blanca"
+  },
+  "popupMensajeNoHttp": {
+    "message": "Esta pestaña no usa http/https y no se modifica.",
+    "description": "Aviso para páginas internas del navegador"
+  },
+  "popupMensajeError": {
+    "message": "No se pudo leer o copiar el enlace de esta pestaña.",
+    "description": "Mensaje de error genérico en el popup"
+  },
+  "popupMensajeErrorReglas": {
+    "message": "No se pudieron actualizar las reglas automáticas.",
+    "description": "Error al activar o desactivar la limpieza automática"
+  },
+  "opcionesTitulo": {
+    "message": "Opciones de Limpia Enlaces",
+    "description": "Título de la página de opciones"
+  },
+  "opcionesSubtitulo": {
+    "message": "Personaliza los parámetros que se quitan, protege dominios de confianza y respalda tu configuración.",
+    "description": "Subtítulo de la página de opciones"
+  },
+  "opcionesSeccionGeneral": {
+    "message": "Comportamiento",
+    "description": "Título de la sección general"
+  },
+  "opcionesLimpiezaAuto": {
+    "message": "Limpiar parámetros automáticamente al navegar (DNR)",
+    "description": "Opción para activar o pausar DNR"
+  },
+  "opcionesDesenvolver": {
+    "message": "Desenvolver redirecciones conocidas (Google, Facebook, Instagram, YouTube, LinkedIn)",
+    "description": "Opción para desenvolver redirecciones al copiar enlaces"
+  },
+  "opcionesSeccionParametros": {
+    "message": "Parámetros propios",
+    "description": "Título de la sección de parámetros personalizados"
+  },
+  "opcionesParametrosDesc": {
+    "message": "Añade otros nombres de parámetros que quieras eliminar además de la lista integrada.",
+    "description": "Descripción de parámetros personalizados"
+  },
+  "opcionesParametroPlaceholder": {
+    "message": "Ejemplo: ref_campana",
+    "description": "Placeholder del campo de parámetro"
+  },
+  "opcionesBotonAnadir": {
+    "message": "Añadir",
+    "description": "Botón para añadir un elemento"
+  },
+  "opcionesParametrosVacios": {
+    "message": "Aún no has añadido parámetros propios.",
+    "description": "Estado vacío para parámetros propios"
+  },
+  "opcionesVerIntegrados": {
+    "message": "Ver parámetros integrados por defecto",
+    "description": "Desplegable de parámetros integrados"
+  },
+  "opcionesSeccionListaBlanca": {
+    "message": "Lista blanca de dominios",
+    "description": "Título de la sección de lista blanca"
+  },
+  "opcionesListaBlancaDesc": {
+    "message": "En estos dominios y sus subdominios no se modificará ningún enlace.",
+    "description": "Descripción de la lista blanca"
+  },
+  "opcionesDominioPlaceholder": {
+    "message": "Ejemplo: tienda-ejemplo.com",
+    "description": "Placeholder del campo de dominio"
+  },
+  "opcionesListaBlancaVacia": {
+    "message": "No hay dominios en la lista blanca.",
+    "description": "Estado vacío de la lista blanca"
+  },
+  "opcionesSeccionRespaldo": {
+    "message": "Respaldo y restablecimiento",
+    "description": "Título de la sección exportar/importar/restaurar"
+  },
+  "opcionesRespaldoDesc": {
+    "message": "Exporta tu configuración en JSON o importa un archivo validado.",
+    "description": "Descripción de respaldo"
+  },
+  "opcionesBotonExportar": {
+    "message": "Exportar JSON",
+    "description": "Botón para exportar configuración"
+  },
+  "opcionesBotonImportar": {
+    "message": "Importar JSON",
+    "description": "Botón para importar configuración"
+  },
+  "opcionesBotonRestaurar": {
+    "message": "Restaurar valores por defecto",
+    "description": "Botón para restaurar valores por defecto"
+  },
+  "opcionesConfirmarRestaurar": {
+    "message": "Confirmar restauración",
+    "description": "Botón de confirmación al restaurar"
+  },
+  "opcionesCancelar": {
+    "message": "Cancelar",
+    "description": "Botón cancelar"
+  },
+  "opcionesEliminarElemento": {
+    "message": "Quitar",
+    "description": "Etiqueta del botón de eliminar un elemento de la lista"
+  },
+  "opcionesGuardado": {
+    "message": "Configuración guardada y reglas actualizadas.",
+    "description": "Aviso al guardar cambios"
+  },
+  "opcionesParametroInvalido": {
+    "message": "Escribe un nombre de parámetro válido (letras, números, _, -, . o ~).",
+    "description": "Error al añadir un parámetro inválido"
+  },
+  "opcionesParametroDuplicado": {
+    "message": "Ese parámetro ya está en tu lista.",
+    "description": "Error al añadir un parámetro repetido"
+  },
+  "opcionesDominioInvalido": {
+    "message": "Escribe un dominio válido (por ejemplo, ejemplo.com).",
+    "description": "Error al añadir un dominio inválido"
+  },
+  "opcionesDominioDuplicado": {
+    "message": "Ese dominio ya está en la lista blanca.",
+    "description": "Error al añadir un dominio repetido"
+  },
+  "opcionesExportado": {
+    "message": "Archivo JSON descargado.",
+    "description": "Confirmación tras exportar"
+  },
+  "opcionesImportado": {
+    "message": "Configuración importada correctamente.",
+    "description": "Confirmación tras importar"
+  },
+  "opcionesRestaurado": {
+    "message": "Se restauraron los valores por defecto.",
+    "description": "Confirmación tras restaurar"
+  },
+  "opcionesErrorGuardar": {
+    "message": "No se pudo guardar la configuración.",
+    "description": "Error cuando falla el guardado local de preferencias"
+  },
+  "opcionesErrorReglas": {
+    "message": "Configuración guardada, pero no se pudieron actualizar las reglas automáticas.",
+    "description": "Error cuando se guardan las opciones pero falla la actualización de DNR"
+  },
+  "opcionesErrorLeerArchivo": {
+    "message": "No se pudo leer el archivo seleccionado.",
+    "description": "Error al leer un archivo JSON al importar"
+  },
+  "errorJsonVacio": {
+    "message": "El archivo JSON está vacío.",
+    "description": "Error de validación al importar un JSON vacío"
+  },
+  "errorJsonInvalido": {
+    "message": "El texto no es un JSON válido.",
+    "description": "Error de validación por sintaxis JSON incorrecta"
+  },
+  "errorConfigNoObjeto": {
+    "message": "La configuración debe ser un objeto JSON.",
+    "description": "Error de validación cuando el JSON raíz no es un objeto"
+  },
+  "errorVersionNoSoportada": {
+    "message": "Versión de configuración no soportada (se esperaba $1).",
+    "description": "Error de validación por versión desconocida"
+  },
+  "errorCampoLimpiezaInvalido": {
+    "message": "El campo \"limpiezaAutomatica\" debe ser booleano.",
+    "description": "Error de validación en limpiezaAutomatica"
+  },
+  "errorCampoRedireccionesInvalido": {
+    "message": "El campo \"desenvolverRedirecciones\" debe ser booleano.",
+    "description": "Error de validación en desenvolverRedirecciones"
+  },
+  "errorCampoParametrosNoLista": {
+    "message": "El campo \"parametrosPropios\" debe ser una lista.",
+    "description": "Error de validación cuando parametrosPropios no es una lista"
+  },
+  "errorDemasiadosParametros": {
+    "message": "Demasiados parámetros propios (máximo permitido: $1).",
+    "description": "Error al superar el máximo de parámetros propios"
+  },
+  "errorParametroInvalidoImportar": {
+    "message": "Parámetro no válido: \"$1\".",
+    "description": "Error al importar un parámetro inválido"
+  },
+  "errorCampoListaBlancaNoLista": {
+    "message": "El campo \"listaBlanca\" debe ser una lista.",
+    "description": "Error de validación cuando listaBlanca no es una lista"
+  },
+  "errorDemasiadosDominios": {
+    "message": "Demasiados dominios en la lista blanca (máximo permitido: $1).",
+    "description": "Error al superar el máximo de dominios en lista blanca"
+  },
+  "errorDominioInvalidoImportar": {
+    "message": "Dominio no válido en lista blanca: \"$1\".",
+    "description": "Error al importar un dominio inválido"
+  },
+  "opcionesPrivacidadPie": {
+    "message": "Limpia Enlaces funciona 100 % en local. No envía datos a ningún servidor ni guarda tu historial.",
+    "description": "Nota de privacidad al pie de las opciones"
+  }
+}
