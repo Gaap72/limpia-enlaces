@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2026 Genaro Aurelio Antonio Pacheco (Gaap72)
+// SPDX-License-Identifier: MIT
+// https://github.com/Gaap72/limpia-enlaces · gaap72-fp-64fbae4f8a
+
 /**
  * Generación de reglas dinámicas de Declarative Net Request (DNR) y validación
  * de configuración para Limpia Enlaces.

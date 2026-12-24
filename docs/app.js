@@ -1,3 +1,7 @@
+// SPDX-FileCopyrightText: 2026 Genaro Aurelio Antonio Pacheco (Gaap72)
+// SPDX-License-Identifier: MIT
+// https://github.com/Gaap72/limpia-enlaces · gaap72-fp-64fbae4f8a
+
 /**
  * Lógica interactiva de la demo web de Limpia Enlaces.
  * Importa la copia idéntica de `extension/limpiador.js` generada por
@@ -454,3 +458,6 @@ btnIdioma.addEventListener('click', () => {
 
 urlEntrada.value = EJEMPLOS.utm;
 aplicarIdioma();
+
+// Crédito de autoría en la consola.
+console.info('limpia-enlaces · © 2026 Gaap72 · https://github.com/Gaap72/limpia-enlaces · gaap72-fp-64fbae4f8a');

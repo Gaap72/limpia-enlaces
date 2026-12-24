@@ -1,3 +1,9 @@
+/*
+ * SPDX-FileCopyrightText: 2026 Genaro Aurelio Antonio Pacheco (Gaap72)
+ * SPDX-License-Identifier: MIT
+ * https://github.com/Gaap72/limpia-enlaces · gaap72-fp-64fbae4f8a
+ */
+
 :root {
   color-scheme: light;
   --fondo: #f8fafc;
@@ -613,4 +619,14 @@ h2 {
   .salida-fila {
     flex-direction: column;
   }
+}
+
+.credito-autor {
+  margin: 0;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.credito-autor a {
+  color: inherit;
 }
